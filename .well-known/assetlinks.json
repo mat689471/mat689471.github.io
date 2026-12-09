@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.mat689471.missioni",
-    "sha256_cert_fingerprints": ["57:A5:EC:93:A3:E3:ED:0D:0C:A2:54:05:6B:B1:E8:03:F5:FD:C2:44:00:15:0F:14:34:B7:72:12:F8:18:58:56"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mat689471.rione",
+      "sha256_cert_fingerprints": [
+        "57:A5:EC:93:A3:E3:ED:0D:0C:A2:54:05:6B:B1:E8:03:F5:FD:C2:44:00:15:0F:14:34:B7:72:12:F8:18:58:56"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mat689471.missioni",
+      "sha256_cert_fingerprints": [
+        "57:A5:EC:93:A3:E3:ED:0D:0C:A2:54:05:6B:B1:E8:03:F5:FD:C2:44:00:15:0F:14:34:B7:72:12:F8:18:58:56"
+      ]
+    }
   }
-}]
+]
